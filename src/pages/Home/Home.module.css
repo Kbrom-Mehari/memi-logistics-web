@@ -1,0 +1,168 @@
+.wrapper {
+  min-height: 100vh;
+  color: #271511;
+  background: linear-gradient(rgb(9, 115, 236), rgb(244, 247, 248));
+}
+
+.hero {
+  padding: 4px 20px 12px;
+  /* background: linear-gradient(180deg, #ffffff 0%, #f5f7fb 100%); */
+}
+
+.heroContent {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.badge {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: #dbeafe;
+  color: #1a7ced;
+  font-size: 13px;
+  font-weight: 700;
+  margin: 0 0 16px;
+}
+
+.title {
+  font-size: 34px;
+  line-height: 1.1;
+  margin: 0 0 16px;
+  font-weight: 800;
+}
+
+.subtitle {
+  font-size: 16px;
+  line-height: 1.6;
+  color: white;
+  margin: 0 auto 24px;
+  max-width: 680px;
+}
+
+.actions {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.primaryBtn,
+.secondaryBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 18px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.primaryBtn {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.secondaryBtn {
+  background: #ffffff;
+  color: #2563eb;
+  border: 1px solid #bfdbfe;
+}
+
+.section,
+.ctaSection {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 20px;
+}
+
+.sectionTitle {
+  font-size: 24px;
+  margin: 0 0 16px;
+  font-weight: 800;
+}
+
+.grid {
+  display: grid;
+  gap: 16px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(17, 24, 39, 0.06);
+}
+
+.cardTitle {
+  font-size: 18px;
+  margin: 0 0 10px;
+  font-weight: 700;
+}
+
+.cardText {
+  margin: 0;
+  color: #4b5563;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+.ctaSection {
+  padding-bottom: 40px;
+}
+
+.ctaText {
+  margin: 0 auto 24px;
+  color: #e2e6eb;
+  line-height: 1.6;
+  font-size: 15px;
+  max-width: 680px;
+}
+@media (min-width: 568px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    /* max-width: 100%; */
+  }
+}
+@media (min-width: 768px) {
+  .hero {
+    padding-top: 4px;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+
+  .subtitle {
+    font-size: 18px;
+  }
+
+  .actions {
+    flex-direction: row;
+  }
+
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    /* max-width: 100%; */
+  }
+
+  .section,
+  .ctaSection {
+    padding-top: 32px;
+    padding-bottom: 32px;
+  }
+}
+
+@media (min-width: 992px) {
+  .heroContent {
+    max-width: 100%;
+  }
+
+  .subtitle {
+    max-width: 760px;
+  }
+}

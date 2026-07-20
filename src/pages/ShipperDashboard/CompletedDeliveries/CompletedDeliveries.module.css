@@ -1,0 +1,70 @@
+.page {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.headerRow {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.badge {
+  display: inline-flex;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--text-h);
+}
+
+.grid {
+  display: grid;
+  gap: 0.5rem;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: grid;
+  gap: 0.3rem;
+  width: 280px;
+  margin: 0 auto;
+  font-size: small;
+}
+.itemInfo {
+  display: flex;
+  justify-content: space-evenly;
+  font-size: medium;
+  margin-bottom: -10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  gap: 2px;
+}
+.route {
+  font-size: smaller;
+}
+.route span {
+  color: rgb(5, 72, 148);
+}
+.card p {
+  color: black !important;
+}
+
+.empty {
+  padding: 1.5rem;
+  text-align: center;
+  background: white;
+  border-radius: 24px;
+  box-shadow: var(--shadow-soft);
+  color: var(--text-h);
+}

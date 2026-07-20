@@ -1,0 +1,47 @@
+.page {
+  display: grid;
+  gap: 1.5rem;
+  background: transparent;
+}
+
+.card {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.sectionHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.sectionHeader h2 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.sectionHeader p {
+  margin: 0;
+  color: #475569;
+}
+
+.badge {
+  display: inline-flex;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  background: #e0f2fe;
+  color: #1d4ed8;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+h1 {
+  margin: 1rem 0 0.25rem;
+  font-size: 1.6rem;
+  color: #111827;
+}
+
+p {
+  margin: 0;
+  color: #475569;
+}
